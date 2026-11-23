@@ -14,7 +14,7 @@ const models = {
     name: "HiFi-GAN",
     clean: n => `HiFiGAN/HifiGAN_audio${n}.wav`,
     ours: n => `Warden/HifiGAN_wmd${n}.wav`,
-    baselines: [{ name: "HFGW", path: n => `HFGw/hfgw_wmd${n}.wav` }],
+    baselines: [{ name: "HFGw", path: n => `HFGw/hfgw_wmd${n}.wav` }],
   },
 };
 let state;
